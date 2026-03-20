@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Progress</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="title">Progress</div>
+
+    <div class="content">
+      <div class="progress-wrapper">
+        <div id="progress-root"></div>
+      </div>
+
+      <div class="controls">
+        <div class="row">
+          <input type="number" id="value" min="0" max="100" value="60" />
+          <span>Value</span>
+        </div>
+
+        <div class="row">
+          <label class="switch">
+            <input type="checkbox" id="animate" />
+            <span class="slider"></span>
+          </label>
+          <span>Animate</span>
+        </div>
+
+        <div class="row">
+          <label class="switch">
+            <input type="checkbox" id="hide" />
+            <span class="slider"></span>
+          </label>
+          <span>Hide</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
